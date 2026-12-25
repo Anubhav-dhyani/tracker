@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+dist/
+
+# Old file-based WhatsApp session / database folders (no longer used, everything is in MongoDB)
+auth_info/
+data/
